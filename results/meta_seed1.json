@@ -1,0 +1,292 @@
+{
+ "E1|A1": {
+  "flagged_share": 0.015,
+  "first_pass": {
+   "topology": 0.535,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.535
+  }
+ },
+ "E1|A2": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "physics": 0.999,
+   "novelty": 1.0,
+   "all": 0.999
+  }
+ },
+ "E1|A3": {
+  "flagged_share": 0.01,
+  "first_pass": {
+   "topology": 0.528,
+   "physics": 0.999,
+   "novelty": 1.0,
+   "all": 0.527
+  }
+ },
+ "E1|A4": {
+  "flagged_share": 0.009,
+  "first_pass": {
+   "topology": 0.524,
+   "physics": 0.999,
+   "novelty": 1.0,
+   "all": 0.523
+  }
+ },
+ "E1|A5": {
+  "flagged_share": 0.015,
+  "first_pass": {
+   "topology": 0.535,
+   "novelty": 1.0,
+   "all": 0.535
+  }
+ },
+ "E1|A6": {
+  "flagged_share": 0.016,
+  "first_pass": {
+   "topology": 0.508,
+   "physics": 0.999,
+   "novelty": 1.0,
+   "all": 0.508
+  }
+ },
+ "E1|A7": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "all": 1.0
+  }
+ },
+ "E2|A1": {
+  "flagged_share": 0.084,
+  "first_pass": {
+   "topology": 0.326,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.326
+  }
+ },
+ "E2|A2": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 1.0
+  }
+ },
+ "E2|A3": {
+  "flagged_share": 0.057,
+  "first_pass": {
+   "topology": 0.363,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.363
+  }
+ },
+ "E2|A4": {
+  "flagged_share": 0.074,
+  "first_pass": {
+   "topology": 0.323,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.323
+  }
+ },
+ "E2|A5": {
+  "flagged_share": 0.084,
+  "first_pass": {
+   "topology": 0.326,
+   "novelty": 1.0,
+   "all": 0.326
+  }
+ },
+ "E2|A6": {
+  "flagged_share": 0.449,
+  "first_pass": {
+   "topology": 0.118,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.118
+  }
+ },
+ "E2|A7": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "all": 1.0
+  }
+ },
+ "E3|A1": {
+  "flagged_share": 0.051,
+  "first_pass": {
+   "topology": 0.388,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.388
+  }
+ },
+ "E3|A2": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 1.0
+  }
+ },
+ "E3|A3": {
+  "flagged_share": 0.058,
+  "first_pass": {
+   "topology": 0.392,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.392
+  }
+ },
+ "E3|A4": {
+  "flagged_share": 0.059,
+  "first_pass": {
+   "topology": 0.387,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.387
+  }
+ },
+ "E3|A5": {
+  "flagged_share": 0.051,
+  "first_pass": {
+   "topology": 0.388,
+   "novelty": 1.0,
+   "all": 0.388
+  }
+ },
+ "E3|A6": {
+  "flagged_share": 0.055,
+  "first_pass": {
+   "topology": 0.386,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.386
+  }
+ },
+ "E3|A7": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "all": 1.0
+  }
+ },
+ "E4|A1": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "topology": 0.776,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.776
+  }
+ },
+ "E4|A2": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 1.0
+  }
+ },
+ "E4|A3": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "topology": 0.779,
+   "physics": 0.999,
+   "novelty": 1.0,
+   "all": 0.778
+  }
+ },
+ "E4|A4": {
+  "flagged_share": 0.002,
+  "first_pass": {
+   "topology": 0.636,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.636
+  }
+ },
+ "E4|A5": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "topology": 0.776,
+   "novelty": 1.0,
+   "all": 0.776
+  }
+ },
+ "E4|A6": {
+  "flagged_share": 0.002,
+  "first_pass": {
+   "topology": 0.592,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.592
+  }
+ },
+ "E4|A7": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "all": 1.0
+  }
+ },
+ "E5|A1": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "topology": 0.804,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.804
+  }
+ },
+ "E5|A2": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 1.0
+  }
+ },
+ "E5|A3": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "topology": 0.763,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.763
+  }
+ },
+ "E5|A4": {
+  "flagged_share": 0.002,
+  "first_pass": {
+   "topology": 0.714,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.714
+  }
+ },
+ "E5|A5": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "topology": 0.804,
+   "novelty": 1.0,
+   "all": 0.804
+  }
+ },
+ "E5|A6": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "topology": 0.729,
+   "physics": 1.0,
+   "novelty": 1.0,
+   "all": 0.729
+  }
+ },
+ "E5|A7": {
+  "flagged_share": 0.0,
+  "first_pass": {
+   "all": 1.0
+  }
+ }
+}
