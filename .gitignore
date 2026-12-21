@@ -4,3 +4,4 @@ data/
 outputs/
 __pycache__/
 .pytest_cache/
+paper/cover_letter_*
