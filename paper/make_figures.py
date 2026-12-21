@@ -95,7 +95,7 @@ def fig_skeleton():
         tk = p[2]; depth = p[0] * s
         a.plot([tk], [depth], "o", ms=6, mfc=C1 if k == 0 else "white", mec=C1, mew=1.4, zorder=3)
     a.set_xlim(-72, 200); a.set_xlabel("hours from onset (17 Mar 2015)"); a.set_ylabel("Dst - b (nT)")
-    a.text(lo - on + 2, -232, "storm segment", fontsize=7, color=INK2)
+    a.text(hi - 1 - on - 2, -232, "storm segment", fontsize=7, color=INK2, ha="right")
     a.set_title("a  Training storm and its skeleton troughs", loc="left")
     fin = P[np.isfinite(P[:, 1])]
     keep = (fin[:, 1] - fin[:, 0]) >= topo.EPS_NT
@@ -227,8 +227,9 @@ def fig_return_levels():
         m = -float(dst.loc[e.t0 - pd.Timedelta(hours=3):e.t0 + pd.Timedelta(hours=3)].min())
         Tm = 1.0 / (rate * (1 + xi * (m - u) / sig) ** (-1 / xi))
         ax.plot([Tm], [m], "D", ms=5, mfc="white", mec=INK, mew=1.2, zorder=4)
-        dy = {"E1": 45, "E4": -40, "E3": -25}.get(e.id, 0)
-        ax.text(Tm * 1.12, m + dy, f"{e.id} {m:.0f} nT", fontsize=6.6, color=INK, va="center")
+        off = {"E1": (40, -24), "E4": (-34, 28), "E3": (-6, -30), "E5": (14, 18)}[e.id]
+        ax.annotate(f"{e.id} {m:.0f} nT", (Tm, m), xytext=off, textcoords="offset points", fontsize=7,
+                    color=INK, ha="center", arrowprops=dict(arrowstyle="-", color=INK2, lw=0.6))
     ax.set_xscale("log"); ax.set_xlim(1, 800); ax.set_ylim(90, 1500)
     ax.plot([], [], "D", ms=5, mfc="white", mec=INK, mew=1.2, label="held-out storm minima")
     ax.set_xlabel("return period (years)"); ax.set_ylabel("severity s = -min Dst (nT)")

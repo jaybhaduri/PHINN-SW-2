@@ -16,13 +16,14 @@ p { margin: 0 0 7pt; text-align: justify; hyphens: auto; }
 .eq .n { float: right; font-style: normal; }
 figure { margin: 10pt 0; page-break-inside: avoid; }
 figure img { width: 100%; }
-figure.narrow img { width: 66%; display: block; margin: auto; }
+figure.narrow img { width: 82%; display: block; margin: auto; }
 figcaption { font-size: 9.5pt; line-height: 1.35; margin-top: 3pt; text-align: justify; }
 table { border-collapse: collapse; font-size: 8.8pt; margin: 6pt auto; page-break-inside: avoid; }
 th, td { padding: 2pt 5pt; text-align: right; border-bottom: 0.4pt solid #ddd; }
 th { border-bottom: 0.9pt solid #333; border-top: 0.9pt solid #333; font-weight: 600; }
 td:first-child, th:first-child { text-align: left; }
 tr.hl td { background: #eef4fc; }
+tr.hl td[rowspan] { background: none; vertical-align: top; }
 tr.sep td { border-top: 0.8pt solid #333; color: #555; }
 .tcap { font-size: 9.5pt; line-height: 1.35; margin: 10pt 0 2pt; text-align: justify; }
 .refs p { text-indent: -14pt; padding-left: 14pt; font-size: 9.8pt; text-align: left; margin-bottom: 3pt; }
@@ -32,7 +33,7 @@ a { color: #1a56a8; text-decoration: none; }
 
 <h1>PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst</h1>
 <div class="authors">Jayabrata Bhaduri<sup>1</sup></div>
-<div class="affil"><sup>1</sup>[Affiliation]<br>Corresponding author: Jayabrata Bhaduri ([e-mail])</div>
+<div class="affil"><sup>1</sup>CapaCloud Corp, Wyoming, USA<br>Corresponding author: Jayabrata Bhaduri (ceo@capa.cloud)</div>
 
 <div class="box"><h2>Key Points</h2><ul class="kp">
 <li>PHINN-2 generates 7-day Dst forecast ensembles from a heavy-tailed conditional flow steered by an extreme-value severity and a persistence-based storm skeleton.</li>
