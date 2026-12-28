@@ -68,4 +68,4 @@ Code: [MIT](LICENSE). Data keep their providers' terms (see Data).
 
 ## Citation
 
-Bhaduri, J. PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst. Manuscript submitted for publication.
+Bhaduri, J., Yusuf, E., & Santra, S. PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst. Manuscript submitted for publication.

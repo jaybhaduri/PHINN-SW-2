@@ -227,7 +227,7 @@ def fig_return_levels():
         m = -float(dst.loc[e.t0 - pd.Timedelta(hours=3):e.t0 + pd.Timedelta(hours=3)].min())
         Tm = 1.0 / (rate * (1 + xi * (m - u) / sig) ** (-1 / xi))
         ax.plot([Tm], [m], "D", ms=5, mfc="white", mec=INK, mew=1.2, zorder=4)
-        off = {"E1": (40, -24), "E4": (-34, 28), "E3": (-6, -30), "E5": (14, 18)}[e.id]
+        off = {"E1": (40, -24), "E4": (-34, 28), "E3": (22, -19), "E5": (14, 18)}[e.id]
         ax.annotate(f"{e.id} {m:.0f} nT", (Tm, m), xytext=off, textcoords="offset points", fontsize=7,
                     color=INK, ha="center", arrowprops=dict(arrowstyle="-", color=INK2, lw=0.6))
     ax.set_xscale("log"); ax.set_xlim(1, 800); ax.set_ylim(90, 1500)
